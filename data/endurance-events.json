@@ -1,6 +1,6 @@
 {
   "source": "https://lemansultimate.com/special-events-calendar-q3-4-2026/",
-  "generated_at": "2026-11-02T17:03:55.654423+00:00",
+  "generated_at": "2026-12-11T00:09:36.150447+00:00",
   "events": [
     {
       "id": "2026-11-13-bahrain",
@@ -33,10 +33,10 @@
       "source": "https://lemansultimate.com/special-events-calendar-q3-4-2026/"
     },
     {
-      "id": "2026-12-18-tba",
-      "title": "6 Hours TBA",
+      "id": "2026-12-18-watkins-glen",
+      "title": "6 Hours Watkins Glen",
       "duration_hours": 6,
-      "track": "Strecke folgt",
+      "track": "Watkins Glen",
       "classes": [
         "Hypercar",
         "WEC LMP2",
